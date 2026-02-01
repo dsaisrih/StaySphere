@@ -17,7 +17,7 @@ public class Main {
     // Database credentials
     private static final String URL = "jdbc:mysql://localhost:3306/staysphere?useSSL=false";
     private static final String USER = "root";        // 🔹 your MySQL username
-    private static final String PASSWORD = "D$ai1919"; // 🔹 your MySQL password
+    private static final String PASSWORD = "sai"; // 🔹 your MySQL password
 
     public static void main(String[] args) {
         // Set native look and feel
